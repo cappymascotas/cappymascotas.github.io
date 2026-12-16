@@ -844,7 +844,7 @@ const datosInventario = [
     stock: 8,
     precio: 40,
     precioAnterior: 50,
-    promoTipo: "",
+    promoTipo: "baja-rotacion",
     emoji: "🧹",
     descripcion: "Recogedor Para Heces + Bolsas marca Pedigree, tamaño S - M, color Amarillo. Material: Plastico."
   },

@@ -842,8 +842,8 @@ const datosInventario = [
     tamano: "S - M · Ammarillo · Pedigree",
     nota: "Plastico",
     stock: 8,
-    precio: 50,
-    precioAnterior: null,
+    precio: 40,
+    precioAnterior: 50,
     promoTipo: "",
     emoji: "🧹",
     descripcion: "Recogedor Para Heces + Bolsas marca Pedigree, tamaño S - M, color Amarillo. Material: Plastico."
@@ -875,20 +875,6 @@ const datosInventario = [
     promoTipo: "",
     emoji: "⭕",
     descripcion: "Juguete Aro Triple marca GENERICO, tamaño S - M, color Verde y Azul. Material: Plastico."
-  },
-  {
-    id: 64,
-    nombre: "Pelota Futbol Para Premios",
-    mascota: "Perro",
-    categoria: "juguetes",
-    tamano: "Mediano · Beige · GENERICO",
-    nota: "Plástico",
-    stock: 1,
-    precio: 30,
-    precioAnterior: null,
-    promoTipo: "",
-    emoji: "⚽",
-    descripcion: "Pelota Futbol Para Premios marca GENERICO, tamaño Mediano, color Beige. Material: Plástico."
   },
   {
     id: 65,
